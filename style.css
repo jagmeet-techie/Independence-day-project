@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+/* Navbar */
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #222;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem 0;
+  z-index: 1000;
+}
+
+#navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+#navbar a:hover {
+  color: orange;
+}
+
+/* Hero Section */
+#page1 {
+  height: 100vh;
+  background: linear-gradient(to right, #ff671f, #ffffff, #04683a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 4rem;
+  text-align: center;
+}
+
+.hero-container {
+  max-width: 900px;
+}
+
+.hero-container img {
+  
+  height: 30rem;
+  margin-bottom: 2rem;
+  border-radius: 20px;
+}
+
+.hero-container h1 {
+  font-size: 3rem;
+  font-family: "Teko", sans-serif;
+  background: #fff;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.word1 {
+  color: #ff671f;
+}
+.word2 {
+  color: navy;
+}
+.word3 {
+  color: #04683a;
+}
+
+/* Section 2 - Content */
+#page2 {
+  padding: 4rem 2rem;
+  background-color: #f9f9f9;
+}
+
+.section-content {
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+.title {
+  font-size: 2rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.orange {
+  color: #ff5e00;
+}
+
+#page2 p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+/* Page 3 - Video */
+#page3 {
+  padding: 4rem 2rem;
+  background-color: #04683a;
+  color: white;
+  text-align: center;
+}
+
+#speech {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.video-section {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-container h1 {
+    font-size: 2rem;
+    padding: 0.8rem;
+  }
+
+  #navbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .video-card iframe {
+    height: 200px;
+  }
+}
